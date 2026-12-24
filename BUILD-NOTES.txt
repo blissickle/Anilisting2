@@ -1,0 +1,3 @@
+Yoru PWA: deploy this folder to an HTTPS static host to publish the website. On Android Chrome, open the published URL and install it from the browser menu.
+
+Yoru Android Studio WebView wrapper: open the YoruAndroid folder in Android Studio and build an APK using Build > Build Bundle(s) / APK(s) > Build APK(s). The Android SDK/Gradle toolchain is not installed in the generation environment, so no compiled APK is included.
